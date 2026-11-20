@@ -211,13 +211,13 @@ document.documentElement.classList.remove("no-js");
   });
   var hours = card.querySelector("[data-fare-hours]"), range = card.querySelector("[data-fare-range]"), out = card.querySelector("[data-fare-out]"),
       total = card.querySelector("[data-fare-total]"), cap = card.querySelector("[data-fare-caption]");
-  for (var i = 0; i < 6; i++) { var h = document.createElement("span"); h.className = "fare_hour"; h.textContent = i ? "+$4.50" : "$5.50"; hours.appendChild(h); }
+  for (var i = 0; i < 6; i++) { var h = document.createElement("span"); h.className = "fare_hour"; h.textContent = i ? "+$4.50" : "$10"; hours.appendChild(h); }
   function setHours() {
     var n = +range.value;
     hours.querySelectorAll(".fare_hour").forEach(function (h, i) { h.classList.toggle("is-on", i < n); });
     out.textContent = n + (n === 1 ? " hour" : " hours");
     cap.textContent = n === 1 ? "for a one-hour ride" : "for a " + n + "-hour ride";
-    tweenTo(total, 5.5 + 4.5 * (n - 1));
+    tweenTo(total, 10 + 4.5 * (n - 1));
   }
   range.addEventListener("input", setHours); setHours();
   var mprice = card.querySelector("[data-fare-mprice]"), mcap = card.querySelector("[data-fare-mcaption]");

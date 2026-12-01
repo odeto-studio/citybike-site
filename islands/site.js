@@ -12,7 +12,7 @@ document.documentElement.classList.remove("no-js");
 
 // Island: data-dcb-app-link. iPhone -> App Store, Android -> Google Play, everything else -> /download.
 (function () {
-  var APP_STORE = "https://apps.apple.com/us/app/drifters-city-bike/id6755121198", GOOGLE_PLAY = "#google-play-url-pending"; // App Store confirmed 2026-10-29; Google Play pending from Ian
+  var APP_STORE = "https://apps.apple.com/us/app/drifters-city-bike/id6755121198", GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.drifterscitybike.app"; // App Store confirmed 2026-10-29; Google Play confirmed by Ian 2026-12-01
   var ua = navigator.userAgent || "";
   var pending = GOOGLE_PLAY.charAt(0) === "#"; // Android keeps /download until Ian has the Play listing
   var t = /iPhone|iPad|iPod/i.test(ua) ? APP_STORE : /Android/i.test(ua) && !pending ? GOOGLE_PLAY : null;
@@ -225,6 +225,8 @@ document.documentElement.classList.remove("no-js");
     b.addEventListener("click", function () {
       card.querySelectorAll("[data-plan]").forEach(function (x) { x.classList.toggle("is-active", x === b); });
       tweenTo(mprice, +b.dataset.price); mcap.textContent = b.dataset.cap;
+      var rides = card.querySelector("[data-fare-rides]"); if (rides && b.dataset.rides) rides.textContent = b.dataset.rides;
+      var who = card.querySelector("[data-fare-who]"); if (who) who.textContent = b.dataset.who || "Anyone, visitors too";
     });
   });
   if (/fare=member/.test(location.search)) card.querySelector('[data-fare-tab="member"]').click();
@@ -848,7 +850,7 @@ window.APPSIM_ROUTES = {"0":{"to":7,"min":12,"km":2.7,"pts":[[41.13,42.57],[40.8
 /* ---- app-link.js ---- */
 // Island: data-dcb-app-link. iPhone -> App Store, Android -> Google Play, everything else keeps its href (/download).
 (function () {
-  var APP_STORE = "https://apps.apple.com/us/app/drifters-city-bike/id6755121198", GOOGLE_PLAY = "#google-play-url-pending"; // App Store confirmed 2026-10-29; Google Play pending from Ian
+  var APP_STORE = "https://apps.apple.com/us/app/drifters-city-bike/id6755121198", GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.drifterscitybike.app"; // App Store confirmed 2026-10-29; Google Play confirmed by Ian 2026-12-01
   var ua = navigator.userAgent || "";
   var pending = GOOGLE_PLAY.charAt(0) === "#"; // Android keeps /download until Ian has the Play listing
   var t = /iPhone|iPad|iPod/i.test(ua) ? APP_STORE : /Android/i.test(ua) && !pending ? GOOGLE_PLAY : null;

@@ -34,5 +34,53 @@
     "poster": "https://image.mux.com/KrlNfP62SI01MnYvkDxf37qdGKyF6YdsVs02PtUyGoWnU/thumbnail.webp?time=0&width=1080",
     "uploaded": "2026-10-30T00:59:23.339Z",
     "mp4_small": "https://stream.mux.com/KrlNfP62SI01MnYvkDxf37qdGKyF6YdsVs02PtUyGoWnU/480p.mp4"
+  },
+  "howto-start": {
+    "slug": "howto-start",
+    "asset_id": "R01qyE01RsEmPFp002J1aUcU00001tasTPiCzUbO9RInTdd4",
+    "playback_id": "02EjJgiuF2jFEXr3PHHafC2aiA9Jpdfbvqwn3nEwTRrM",
+    "duration": 52.166667,
+    "aspect_ratio": "9:16",
+    "hls": "https://stream.mux.com/02EjJgiuF2jFEXr3PHHafC2aiA9Jpdfbvqwn3nEwTRrM.m3u8",
+    "mp4": "https://stream.mux.com/02EjJgiuF2jFEXr3PHHafC2aiA9Jpdfbvqwn3nEwTRrM/720p.mp4",
+    "poster": "https://image.mux.com/02EjJgiuF2jFEXr3PHHafC2aiA9Jpdfbvqwn3nEwTRrM/thumbnail.webp?time=0&width=1080",
+    "uploaded": "2026-12-08T18:50:37.106Z",
+    "mp4_small": "https://stream.mux.com/02EjJgiuF2jFEXr3PHHafC2aiA9Jpdfbvqwn3nEwTRrM/480p.mp4"
+  },
+  "howto-lock": {
+    "slug": "howto-lock",
+    "asset_id": "mLKh2MLxy9tTOJri02mUEaY6ax7H01O46JGZ6SjYTaiB4",
+    "playback_id": "2XZBaqIcUUxXIFkAH9RNeswzHR333TjOME00OMyKzS7Q",
+    "duration": 67.333333,
+    "aspect_ratio": "9:16",
+    "hls": "https://stream.mux.com/2XZBaqIcUUxXIFkAH9RNeswzHR333TjOME00OMyKzS7Q.m3u8",
+    "mp4": "https://stream.mux.com/2XZBaqIcUUxXIFkAH9RNeswzHR333TjOME00OMyKzS7Q/720p.mp4",
+    "poster": "https://image.mux.com/2XZBaqIcUUxXIFkAH9RNeswzHR333TjOME00OMyKzS7Q/thumbnail.webp?time=0&width=1080",
+    "uploaded": "2026-12-08T18:51:37.755Z",
+    "mp4_small": "https://stream.mux.com/2XZBaqIcUUxXIFkAH9RNeswzHR333TjOME00OMyKzS7Q/480p.mp4"
+  },
+  "howto-end": {
+    "slug": "howto-end",
+    "asset_id": "MP00Db4U013GJ02Se9ALl5BC51nJF55d3OELjFdda8PefE",
+    "playback_id": "l3wbyu14WLjx502zedDXtM00sHRFXAyuHtTElDeunArMk",
+    "duration": 60.766667,
+    "aspect_ratio": "9:16",
+    "hls": "https://stream.mux.com/l3wbyu14WLjx502zedDXtM00sHRFXAyuHtTElDeunArMk.m3u8",
+    "mp4": "https://stream.mux.com/l3wbyu14WLjx502zedDXtM00sHRFXAyuHtTElDeunArMk/720p.mp4",
+    "poster": "https://image.mux.com/l3wbyu14WLjx502zedDXtM00sHRFXAyuHtTElDeunArMk/thumbnail.webp?time=0&width=1080",
+    "uploaded": "2026-12-08T18:52:35.933Z",
+    "mp4_small": "https://stream.mux.com/l3wbyu14WLjx502zedDXtM00sHRFXAyuHtTElDeunArMk/480p.mp4"
+  },
+  "howto-no-connection": {
+    "slug": "howto-no-connection",
+    "asset_id": "wLx1mkxhoiURrcmRYRSgr2uYcQ3zQ8pAbv01t7Zmd2HQ",
+    "playback_id": "S3sKTBhx01FgfQ01v01ZCC4hwrdmh1SJeXnzXY9jy9UHSs",
+    "duration": 33.166667,
+    "aspect_ratio": "9:16",
+    "hls": "https://stream.mux.com/S3sKTBhx01FgfQ01v01ZCC4hwrdmh1SJeXnzXY9jy9UHSs.m3u8",
+    "mp4": "https://stream.mux.com/S3sKTBhx01FgfQ01v01ZCC4hwrdmh1SJeXnzXY9jy9UHSs/720p.mp4",
+    "poster": "https://image.mux.com/S3sKTBhx01FgfQ01v01ZCC4hwrdmh1SJeXnzXY9jy9UHSs/thumbnail.webp?time=0&width=1080",
+    "uploaded": "2026-12-08T18:53:17.020Z",
+    "mp4_small": "https://stream.mux.com/S3sKTBhx01FgfQ01v01ZCC4hwrdmh1SJeXnzXY9jy9UHSs/480p.mp4"
   }
 }
